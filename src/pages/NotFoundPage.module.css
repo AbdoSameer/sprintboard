@@ -1,0 +1,26 @@
+.page {
+  align-items: center;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.code {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.hint {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.backLink {
+  font-weight: 600;
+}
